@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday ❤️</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body class="bg-pink-50 font-[Poppins] overflow-x-hidden">
+
+    <!-- Floating Hearts -->
+    <div id="floating-hearts"></div>
+
+    <!-- ========================= -->
+    <!-- LOADING -->
+    <!-- ========================= -->
+
+    <section id="loadingScreen"
+        class="fixed inset-0 flex items-center justify-center flex-col bg-gradient-to-br from-pink-200 via-rose-100 to-pink-50 z-50">
+
+        <img src="assets/images/flamingo.png"
+            class="w-40 animate-bounce">
+
+        <h1 class="title text-6xl text-pink-500 mt-8">
+
+            Hi Hasian 🩷
+
+        </h1>
+
+        <p class="text-center mt-5 text-gray-600 leading-8 px-8">
+
+            Aku membuat hadiah kecil ini...
+
+            <br>
+
+            khusus untuk orang yang paling spesial
+            di hidupku.
+
+        </p>
+
+        <div
+            class="w-14 h-14 rounded-full border-4 border-pink-300 border-t-pink-500 animate-spin mt-10">
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- WELCOME -->
+    <!-- ========================= -->
+
+    <section id="welcomeSection"
+        class="hidden min-h-screen flex justify-center items-center px-6">
+
+        <div class="card-love">
+
+            <img
+                src="assets/images/flamingo.png"
+                class="flamingo mx-auto">
+
+            <h1 class="title text-6xl text-pink-500 mt-6">
+
+                Hi Hasian ❤️
+
+            </h1>
+
+            <p class="mt-6 text-gray-600 leading-8">
+
+                Hari ini adalah hari yang sangat spesial.
+
+                <br><br>
+
+                Aku membuat sebuah hadiah kecil
+                khusus untukmu.
+
+            </p>
+
+            <button
+                id="startBtn"
+                class="start-btn mt-10">
+
+                ✨ Aku Siap ✨
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- PASSWORD -->
+    <!-- ========================= -->
+
+    <section
+        id="passwordSection"
+        class="hidden min-h-screen flex justify-center items-center px-6">
+
+        <div class="card-love">
+
+            <div class="text-6xl">
+
+                💌
+
+            </div>
+
+            <h2 class="title text-5xl text-pink-500 mt-5">
+
+                Secret Gift
+
+            </h2>
+
+            <p class="mt-5 text-gray-600 leading-8">
+
+                Masukkan tanggal pertama kita jadian ❤️
+
+            </p>
+
+            <input
+
+                id="password"
+
+                type="text"
+
+                placeholder="AWAS SALAHHHHH BB"
+
+                class="w-full mt-8 p-4 rounded-full border text-center">
+
+            <button
+
+                id="checkPassword"
+
+                class="start-btn mt-5">
+
+                💖 Buka Hadiah
+
+            </button>
+
+            <p
+
+                id="errorText"
+
+                class="hidden text-red-500 mt-5">
+
+                Hehe 🤭
+
+                Masih salah sayang ❤️
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- GIFT -->
+    <!-- ========================= -->
+
+    <section
+
+        id="giftSection"
+
+        class="hidden min-h-screen flex justify-center items-center">
+
+        <div class="text-center">
+
+            <div
+
+                id="giftBox"
+
+                class="text-9xl cursor-pointer hover:scale-110 duration-300">
+
+                🎁
+
+            </div>
+
+            <h2
+
+                class="title text-5xl mt-8 text-pink-500">
+
+                Klik Hadiahnya ❤️
+
+            </h2>
+
+            <p class="mt-5 text-gray-600">
+
+                Aku harap kamu suka...
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ========================= -->
+    <!-- HERO -->
+    <!-- ========================= -->
+
+    <section
+
+        id="heroSection"
+
+        class="hidden hero">
+
+        <div class="card-love">
+
+            <img
+
+                src="assets/images/flamingo.png"
+
+                class="flamingo mx-auto">
+
+            <h1
+
+                class="title text-7xl text-pink-500 mt-5">
+
+                Happy Birthday
+
+            </h1>
+
+            <h2
+
+                class="text-3xl font-bold text-pink-400 mt-3">
+
+                Hasian ❤️
+
+            </h2>
+
+            <p
+
+                class="mt-8 text-gray-600 leading-8">
+
+                Selamat ulang tahun untuk perempuan
+                paling spesial di hidupku.
+
+                <br><br>
+
+                Semoga semua impianmu tercapai,
+                selalu sehat,
+                selalu bahagia,
+                dan semoga aku masih bisa menemanimu
+                di setiap ulang tahun berikutnya.
+
+            </p>
+
+            <div class="mt-10">
+
+                <h3
+
+                    class="title text-4xl text-pink-500">
+
+                    Made with ❤️ by Dinan
+
+                </h3>
+
+            </div>
+
+            <div class="mt-10 animate-bounce">
+
+                <span class="text-pink-400">
+
+                    Scroll Down
+
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===================================== -->
+    <!-- LETTER SECTION -->
+    <!-- PART 2 DIMULAI DARI SINI -->
+    <!-- ===================================== -->
+
+    <!-- ========================= -->
+<!-- LETTER -->
+<!-- ========================= -->
+
+<section id="letterSection" class="min-h-screen flex items-center justify-center px-6 py-20">
+
+    <div class="card-love max-w-3xl">
+
+        <div class="text-6xl mb-5">
+            💌
+        </div>
+
+        <h2 class="title text-6xl text-pink-500">
+            Dear Hasian,
+        </h2>
+
+        <div class="mt-8 text-gray-600 leading-9 text-lg text-left">
+
+            <p>
+                Selamat ulang tahun yaa, sayangku. ❤️
+            </p>
+
+            <br>
+
+            <p>
+                Hari ini adalah hari dimana seseorang yang paling berarti
+                di hidupku dilahirkan ke dunia.
+            </p>
+
+            <br>
+
+            <p>
+                Terima kasih karena selalu hadir,
+                selalu mendukungku,
+                selalu menghiburku,
+                dan selalu menjadi tempat pulang yang paling nyaman.
+            </p>
+
+            <br>
+
+            <p>
+                Semoga di umur yang baru ini kamu selalu diberikan kesehatan,
+                kebahagiaan,
+                rezeki yang melimpah,
+                dan semua impianmu bisa tercapai.
+            </p>
+
+            <br>
+
+            <p>
+                Aku tahu mungkin aku belum menjadi orang yang sempurna,
+                tapi aku akan selalu berusaha menjadi seseorang yang bisa
+                membuatmu tersenyum setiap hari.
+            </p>
+
+            <br>
+
+            <p>
+                Terima kasih sudah menjadi bagian dari hidupku.
+            </p>
+
+            <br>
+
+            <p>
+                I love you more than yesterday,
+                and less than tomorrow. ❤️
+            </p>
+
+            <br>
+
+            <p class="font-semibold text-pink-500">
+                — Dinan
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- GALLERY -->
+<!-- ========================= -->
+
+<section id="gallerySection" class="min-h-screen py-20 px-6">
+
+    <h2 class="title text-6xl text-center text-pink-500 mb-14">
+
+        Our Memories 📸
+
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+
+        <div class="card-love">
+
+            <img src="assets/images/foto6.jpg"
+                class="rounded-2xl w-full">
+
+            <h3 class="mt-5 font-bold text-xl">
+                First Photo ❤️
+            </h3>
+
+        </div>
+
+        <div class="card-love">
+
+            <img src="assets/images/foto2.jpg"
+                class="rounded-2xl w-full">
+
+            <h3 class="mt-5 font-bold text-xl">
+                Our Date 🌸
+            </h3>
+
+        </div>
+
+        <div class="card-love">
+
+            <img src="assets/images/foto4.jpg"
+                class="rounded-2xl w-full">
+
+            <h3 class="mt-5 font-bold text-xl">
+                Favorite Memory 🦩
+            </h3>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- 10 THINGS -->
+<!-- ========================= -->
+
+<section id="reasonSection" class="min-h-screen flex items-center py-20 px-6">
+
+    <div class="max-w-4xl mx-auto card-love">
+
+        <h2 class="title text-6xl text-center text-pink-500">
+
+            10 Things I Love About You ❤️
+
+        </h2>
+
+        <div class="mt-10 space-y-5 text-lg leading-8">
+
+            <p>🌷 1. Senyummu selalu bikin hariku lebih baik.</p>
+            <p>🌷 2. Kamu selalu ada saat aku butuh.</p>
+            <p>🌷 3. Kamu perhatian sama hal-hal kecil.</p>
+            <p>🌷 4. Kamu selalu mendukung apa yang aku lakukan.</p>
+            <p>🌷 5. Kamu membuat aku menjadi orang yang lebih baik.</p>
+            <p>🌷 6. Kamu lucu dengan caramu sendiri.</p>
+            <p>🌷 7. Kamu selalu membuatku merasa dicintai.</p>
+            <p>🌷 8. Kamu pendek WKKWKKWKWKWK.</p>
+            <p>🌷 9. Kamu adalah rumah bagiku.</p>
+            <p>🌷 10. Karena kamu adalah Hasian-ku.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- CAKE -->
+<!-- ========================= -->
+
+<section id="cakeSection" class="min-h-screen flex items-center justify-center px-6">
+
+    <div class="card-love">
+
+        <div id="cake" class="text-[120px]">
+
+            🎂
+
+        </div>
+
+        <h2 class="title text-5xl text-pink-500 mt-6">
+
+            Make A Wish ✨
+
+        </h2>
+
+        <p class="mt-5 text-gray-600">
+
+            Semoga semua doa dan harapanmu
+            terkabul yaa ❤️
+
+        </p>
+
+        <button
+            id="blowBtn"
+            class="start-btn mt-8">
+
+            🎉 Blow The Candle
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- ENDING -->
+<!-- ========================= -->
+
+<section id="endingSection" class="min-h-screen flex items-center justify-center px-6 py-20">
+
+    <div class="card-love">
+
+        <div class="text-7xl mb-6">
+
+            🦩
+
+        </div>
+
+        <h1 class="title text-7xl text-pink-500">
+
+            Happy Birthday
+
+        </h1>
+
+        <h2 class="text-4xl mt-4 text-pink-400">
+
+            Hasian ❤️
+
+        </h2>
+
+        <p class="mt-10 text-lg leading-9 text-gray-600">
+
+            Terima kasih sudah lahir ke dunia.
+
+            <br><br>
+
+            Terima kasih sudah memilih
+            untuk berjalan bersamaku.
+
+            <br><br>
+
+            Aku berharap kita masih akan
+            merayakan banyak ulang tahun
+            bersama di masa depan.
+
+        </p>
+
+        <div class="mt-12">
+
+            <h2 class="title text-5xl text-pink-500">
+
+                I Love You ❤️
+
+            </h2>
+
+            <p class="mt-5 text-xl">
+
+                Forever Starts With You.
+
+            </p>
+
+        </div>
+
+        <div class="mt-12">
+
+            <p class="text-pink-400">
+
+                Made with endless love
+
+            </p>
+
+            <h2 class="title text-5xl text-pink-500">
+
+                — Dinan
+
+            </h2>
+
+        </div>
+
+    </div>
+
+</section>
+
+<audio id="bgMusic" loop>
+    <source src="assets/music/lagu.mp3" type="audio/mp3">
+</audio>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
